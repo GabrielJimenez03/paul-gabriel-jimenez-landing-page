@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paul Gabriel Jimenez</title>
+  <style>
+    :root {
+      --primary: #121212;
+      --accent: #4A4A4A;
+      --bg: #FFFFFF;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      color: var(--primary);
+      background: var(--bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Hero */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 80px 24px;
+    }
+
+    .hero img {
+      width: 180px;
+      height: auto;
+      margin-bottom: 32px;
+    }
+
+    .hero h1 {
+      font-size: 2.75rem;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      color: var(--primary);
+    }
+
+    .hero .tagline {
+      margin-top: 16px;
+      font-size: 1.25rem;
+      font-weight: 700;
+      font-style: italic;
+      color: var(--primary);
+      letter-spacing: 0.02em;
+    }
+
+    .divider {
+      width: 48px;
+      height: 1px;
+      background: var(--accent);
+      margin: 28px auto 0;
+    }
+
+    /* About */
+    .about {
+      padding: 96px 0;
+      border-top: 1px solid #eee;
+    }
+
+    .about h2 {
+      font-size: 1.75rem;
+      font-weight: 400;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+      text-align: center;
+    }
+
+    .about p {
+      font-size: 1.1rem;
+      color: var(--accent);
+      max-width: 620px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .about .cta {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: var(--bg);
+      text-decoration: none;
+      font-size: 0.95rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 14px 36px;
+      border: 1px solid var(--primary);
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .btn:hover {
+      background: var(--bg);
+      color: var(--primary);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--primary);
+      color: var(--bg);
+      padding: 56px 24px;
+      text-align: center;
+    }
+
+    footer h3 {
+      font-size: 1.25rem;
+      font-weight: 400;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    footer .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 28px;
+      justify-content: center;
+      margin-bottom: 24px;
+    }
+
+    footer a {
+      color: var(--bg);
+      text-decoration: none;
+      font-size: 1rem;
+      letter-spacing: 0.03em;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.2s ease;
+    }
+
+    footer a:hover {
+      border-bottom-color: var(--bg);
+    }
+
+    footer .copyright {
+      font-size: 0.85rem;
+      color: #888;
+      letter-spacing: 0.03em;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 2rem; }
+      .hero img { width: 140px; }
+      .about { padding: 64px 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <header class="hero">
+    <img src="brand_assets/Gabriel Jimenez logo.png" alt="Paul Gabriel Jimenez monogram logo" />
+    <h1>Paul Gabriel Jimenez</h1>
+    <p class="tagline">A landing page of my resume.</p>
+    <div class="divider"></div>
+  </header>
+
+  <!-- About -->
+  <section class="about">
+    <div class="container">
+      <h2>About</h2>
+      <p>
+        Welcome. This is the professional home of Paul Gabriel Jimenez &mdash; a
+        curated, one-page introduction to my background, skills, and experience.
+        Built for companies, executives, and hiring teams, it distills my resume
+        into a clean, focused presentation so you can quickly get a sense of who
+        I am and the value I bring.
+      </p>
+      <div class="cta">
+        <a href="#contact" class="btn">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <h3>Get in Touch</h3>
+    <div class="links">
+      <a href="mailto:hello@paulgabrieljimenez.com">Email</a>
+      <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="#" target="_blank" rel="noopener">Resume</a>
+    </div>
+    <p class="copyright">&copy; 2026 Paul Gabriel Jimenez. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
